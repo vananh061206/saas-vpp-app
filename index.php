@@ -104,9 +104,9 @@ $usedMb  = round($dbMb + $filesMb, 3);
 <header>
   <div>
     <h2 style="margin:0"><?= htmlspecialchars($TENANT_NAME) ?></h2>
-    <small>Database: <?= htmlspecialchars($DB_NAME) ?> | Dung lượng: <?= $usedMb ?> / <?= $STORAGE_LIMIT_MB ?> MB</small>
+    
   </div>
-  <span class="badge">Phiên bản: <?= htmlspecialchars($APP_VERSION) ?> (DB v<?= getSchemaVersion($pdo) ?>)</span>
+  
 </header>
 
 <div class="container">
